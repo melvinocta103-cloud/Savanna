@@ -32,7 +32,7 @@ This project was built to practice frontend development and simulate a real-worl
 
 ## Preview
 
-(Add screenshots here)
+
 
 ## Contact
 
