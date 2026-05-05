@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Read the Savanna blog for the latest fashion trends, beauty tips, and wellness advice.">
+    <meta name="keywords" content="fashion blog, beauty tips, lifestyle, wellness blog">
+    <meta name="author" content="Savanna">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;700&display=swap" rel="stylesheet">
+    <title>Blog | Savanna</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loader"><div class="spinner"></div></div>
+
+<nav class="navbar">
+    <div class="logo">Savanna</div>
+    <div class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">☰</div>
+    <div class="nav-links" id="nav-links">
+        <button id="theme-toggle">🌙</button>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</nav>
+
+<main>
+    <section class="hero hero-small">
+        <div class="hero-overlay">
+            <h1>Our Blog</h1>
+            <p>Discover the latest in fashion, beauty &amp; wellness.</p>
+            <div class="hero-buttons">
+                <a href="#blog-content"><button>Start Reading</button></a>
+                <a href="#newsletter"><button class="secondary">Subscribe</button></a>
+            </div>
+        </div>
+    </section>
+
+    <section class="blog" id="blog-content">
+        <h2>Latest Posts</h2>
+        <div class="card-container" id="blog-container">
+            <!-- Dynamic cards loaded from blog.json -->
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <h2 class="gradient-text">What Our Readers Say</h2>
+        <div class="testimonial-container">
+            <div class="testimonial"><p>"Savanna completely changed my daily routine. I feel more confident and balanced!"</p><h4>- Aisha</h4></div>
+            <div class="testimonial"><p>"The fashion tips are always on point. I love the clean and modern vibe."</p><h4>- Rahul</h4></div>
+            <div class="testimonial"><p>"A perfect mix of beauty and wellness. This site feels premium!"</p><h4>- Meera</h4></div>
+        </div>
+    </section>
+
+    <section class="newsletter" id="newsletter">
+        <h2>Join Our Community</h2>
+        <p>Get weekly tips on fashion, beauty, and wellness.</p>
+        <form class="newsletter-form" action="https://formspree.io/f/xkoyrngr" method="POST">
+            <input type="email" name="email" placeholder="Enter your email" required>
+            <button type="submit">Subscribe</button>
+        </form>
+    </section>
+
+    <section class="cta">
+        <h2>Start Your Lifestyle Journey Today</h2>
+        <p>Join thousands of readers improving their lives daily.</p>
+        <a href="contact.html"><button>Get Started</button></a>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-brand"><h2>Savanna</h2><p>Inspire. Empower. Elevate.</p></div>
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="blog.html">Blog</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-contact"><h3>Contact</h3><p>Email: hello@savanna.com</p><p>Phone: +91 98765 43210</p></div>
+    </div>
+    <div class="footer-bottom">
+        <p>Designed &amp; Developed by Darklord</p>
+        <p>&copy; 2026 Savanna Lifestyle. All rights reserved.</p>
+    </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

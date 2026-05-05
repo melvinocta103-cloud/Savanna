@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Get in touch with Savanna Lifestyle. We'd love to hear from you about collaborations, projects, or feedback.">
+    <meta name="keywords" content="contact, hire, fashion, beauty, lifestyle">
+    <meta name="author" content="Savanna">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;700&display=swap" rel="stylesheet">
+    <title>Contact | Savanna</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loader"><div class="spinner"></div></div>
+
+<nav class="navbar">
+    <div class="logo">Savanna</div>
+    <div class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">☰</div>
+    <div class="nav-links" id="nav-links">
+        <button id="theme-toggle">🌙</button>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</nav>
+
+<main>
+    <section class="hero hero-small">
+        <div class="hero-overlay">
+            <h1>Get In Touch</h1>
+            <p>We'd love to hear from you. Let's build something amazing.</p>
+            <div class="hero-buttons">
+                <a href="#contact-form"><button>Send Message</button></a>
+                <a href="blog.html"><button class="secondary">View Blog</button></a>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact-form">
+        <h2>Contact Us</h2>
+        <form action="https://formspree.io/f/xkoyrngr" method="POST">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Your Name" required>
+            <label for="email">Your Email</label>
+            <input type="email" id="email" name="email" placeholder="Your Email" required>
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="Phone Number">
+            <label for="message">Your Message</label>
+            <textarea id="message" name="message" placeholder="Your Message"></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <section class="testimonials">
+        <h2 class="gradient-text">Why Choose Savanna</h2>
+        <div class="testimonial-container">
+            <div class="testimonial"><p>"Savanna completely changed my daily routine. I feel more confident and balanced!"</p><h4>- Aisha</h4></div>
+            <div class="testimonial"><p>"The fashion tips are always on point. I love the clean and modern vibe."</p><h4>- Rahul</h4></div>
+            <div class="testimonial"><p>"A perfect mix of beauty and wellness. This site feels premium!"</p><h4>- Meera</h4></div>
+        </div>
+    </section>
+
+    <section class="newsletter" id="newsletter">
+        <h2>Join Our Community</h2>
+        <p>Get weekly tips on fashion, beauty, and wellness.</p>
+        <form class="newsletter-form" action="https://formspree.io/f/xkoyrngr" method="POST">
+            <input type="email" name="email" placeholder="Enter your email" required>
+            <button type="submit">Subscribe</button>
+        </form>
+    </section>
+
+    <section class="cta">
+        <h2>Work With Us</h2>
+        <p>Have a project in mind? Let's build something amazing.</p>
+        <a href="#contact-form"><button>Hire Us</button></a>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-brand"><h2>Savanna</h2><p>Inspire. Empower. Elevate.</p></div>
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="blog.html">Blog</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-contact"><h3>Contact</h3><p>Email: hello@savanna.com</p><p>Phone: +91 98765 43210</p></div>
+    </div>
+    <div class="footer-bottom">
+        <p>Designed &amp; Developed by Darklord</p>
+        <p>&copy; 2026 Savanna Lifestyle. All rights reserved.</p>
+    </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

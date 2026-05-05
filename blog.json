@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Top Fashion Trends 2026",
+    "image": "images/fashion.webp",
+    "desc": "Explore the latest fashion styles."
+  },
+  {
+    "title": "Daily Skincare Routine",
+    "image": "images/beauty.webp",
+    "desc": "Simple beauty habits for glowing skin."
+  },
+  {
+    "title": "Healthy Living Tips",
+    "image": "images/wellness.webp",
+    "desc": "Stay fit and energized every day."
+  }
+]
